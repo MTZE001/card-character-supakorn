@@ -3,3 +3,6 @@
 
 # การ์ดใบที่ 2
 <img width="1240" height="1748" alt="2" src="https://github.com/user-attachments/assets/76df99c7-0f99-4c05-9fbe-ebadbd96dc17" />
+
+# การ์ดใบที่ 3
+<img width="1240" height="1748" alt="3" src="https://github.com/user-attachments/assets/f4284744-c6fc-40ac-a1eb-60ef8448eb84" />
